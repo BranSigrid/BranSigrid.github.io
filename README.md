@@ -1,1 +1,1 @@
-# BranSigrid-github.io
+# BranSigrid.github.io
